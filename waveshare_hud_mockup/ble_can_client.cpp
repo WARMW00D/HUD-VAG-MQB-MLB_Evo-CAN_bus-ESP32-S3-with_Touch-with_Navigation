@@ -50,6 +50,7 @@ static const AclRule ACL[] = {
 #else
     { ACL_PERMIT,           200, 0x2A6,      0x7FF      },  /* ACC_12: заданная        */
     { ACL_PERMIT,           200, 0x2A8,      0x7FF      },  /* ACC_14: статус          */
+    { ACL_PERMIT,           200, 0x6B8,      0x7FF      },  /* Kombi_03: уровень топлива */
 #endif
     { ACL_PERMIT,           200, 0x31E,      0x7FF      },  /* лимитер (CRC+BZ)        */
 #if HUD_PLATFORM != HUD_PLATFORM_MQB

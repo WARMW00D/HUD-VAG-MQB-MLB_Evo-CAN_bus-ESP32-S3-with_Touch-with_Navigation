@@ -36,7 +36,7 @@ extern "C" {
 #define V_FUEL   (1u << 18)  /* fuel_l100_x10 (Motor_04)          */
 #define V_CLOCK  (1u << 19)  /* часы машины свежие (Diagnose_01)  */
 #define V_BC     (1u << 20)  /* бортовой компьютер (BAP_BC 0x0F)  */
-#define V_BCFUEL (1u << 21)  /* bc_fuel_pct (BAP_BC fct 0x1C)     */
+#define V_BCFUEL (1u << 21)  /* bc_fuel_pct (Kombi_03 / BAP_BC) */
 #define V_RLS    (1u << 22)  /* rls_* (RLS_01 0x5A0)              */
 #define V_WHEEL  (1u << 23)  /* wheel_pct (BCM1_04 0x64F)         */
 #define V_SWA    (1u << 24)  /* swa_* (SWA_01 0x30F)              */
@@ -118,7 +118,7 @@ typedef struct {
     uint16_t bcl_vavg_x10;
     uint16_t bc_range_km;    /* fct 0x16 запас хода, км         */
     uint32_t bc_odo_x10;     /* fct 0x17 одометр, км x10        */
-    uint8_t  bc_fuel_pct;    /* fct 0x1C уровень топлива, %     */
+    uint8_t  bc_fuel_pct;    /* уровень топлива, %              */
 
     uint8_t  rg_active;      /* BAP 0x11: 0 нет, 1 ведётся, 2 пауза     */
     uint8_t  man_main;       /* BAP 0x17 MainElement                    */
