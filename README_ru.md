@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Доступна новая версия проекта — [HUD Waveshare S3 v2](https://github.com/WARMW00D/HUD_Waveshare_S3_ver2).
+
 # HUD для Audi A4 B9 (MLB-Evo/MQB) на Waveshare ESP32-S3-Touch-LCD-3.49
 
 Самодельный проекционный дисплей (HUD) с живыми данными автомобиля: скорость,
