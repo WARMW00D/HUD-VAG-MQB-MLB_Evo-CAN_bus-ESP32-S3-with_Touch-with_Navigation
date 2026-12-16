@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> A new version of this project is available in the [HUD Waveshare S3 v2 repository](https://github.com/WARMW00D/HUD_Waveshare_S3_ver2).
+
 # HUD for Audi A4 B9 (MLB-Evo/MQB) on Waveshare ESP32-S3-Touch-LCD-3.49
 
 A DIY head-up display showing live vehicle data: speed, gear, cruise control and
