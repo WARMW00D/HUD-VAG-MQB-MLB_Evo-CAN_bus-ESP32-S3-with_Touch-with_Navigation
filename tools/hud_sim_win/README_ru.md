@@ -13,7 +13,7 @@
 *Окно симулятора: экран HUD (полный режим с анимированной стрелкой), шкала времени с метками манёвров, список логов поездки и журнал прошивки*
 
 > **Логи нужно записать заранее.** Эмулятор ничего не снимает с машины, он только проигрывает файлы `can_log_NNNN.txt`.
-> Их пишет CAN-логгер на ESP32: [esp32-CAN-sniffer-logger-screener](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener).
+> Их пишет CAN-логгер на ESP32: [ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player).
 > Проедьте с ним нужный маршрут (для карты и навигации — с включённым ведением по маршруту), затем откройте файл или папку с
 > записью в эмуляторе.
 

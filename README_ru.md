@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Доступна новая версия проекта — [HUD Waveshare S3 v2](https://github.com/WARMW00D/HUD_Waveshare_S3_ver2).
+> Доступна новая версия проекта — [HUD Waveshare S3 v2](https://github.com/WARMW00D/HUD-VAG-MQB-MLB_Evo-CAN_bus-ESP32-S3-with-Touch-with_Navigation-Variant2).
 
 # HUD для Audi A4 B9 (MLB-Evo/MQB) на Waveshare ESP32-S3-Touch-LCD-3.49
 
@@ -9,7 +9,7 @@
 
 [English version](README.md)
 
-> **Источник данных** — сниффер / BLE-гейт: [esp32-CAN-sniffer-logger-screener](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener).
+> **Источник данных** — сниффер / BLE-гейт: [ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player).
 > Там же описан упрощённый CAN→BLE-гейт для HUD (без SD-карты, питание от ACC).
 
 > **Отказ от ответственности.** Это экспериментальный любительский проект, предоставляемый «как есть», без каких-либо гарантий. Сборка, установка и использование осуществляются полностью на ваш риск и под вашу ответственность; авторы ответственности не несут. Устройство не является системой безопасности, и полагаться на него за рулём нельзя. Оповещения о камерах могут быть ограничены или запрещены в вашей стране. См. [Отказ от ответственности](#отказ-от-ответственности-и-ответственность-пользователя).
@@ -201,8 +201,8 @@ Audi: I-CAN на MLB-Evo / Comfort CAN на MQB (500 кбит/с)
 | Узел | Что |
 |---|---|
 | Дисплей | Waveshare **ESP32-S3-Touch-LCD-3.49 V2**, 172×640, используется в альбомной ориентации 640×172 |
-| Сниффер | ESP32-S3 (Super Mini или WROOM) + трансивер TJA1051T/3, прошивка сниффера **2.6.0+** (протокол ACL) — [esp32-CAN-sniffer-logger-screener](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener) |
-| BLE-гейт | Упрощённый вариант сниффера только для HUD: ESP32-S3 Super Mini + TJA1051T/3, без SD и RTC, питание от ACC. Тот же BLE-протокол — описан в том же [репозитории](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener) |
+| Сниффер | ESP32-S3 (Super Mini или WROOM) + трансивер TJA1051T/3, прошивка сниффера **2.6.0+** (протокол ACL) — [ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player) |
+| BLE-гейт | Упрощённый вариант сниффера только для HUD: ESP32-S3 Super Mini + TJA1051T/3, без SD и RTC, питание от ACC. Тот же BLE-протокол — описан в том же [репозитории](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player) |
 | Свой CAN-трансивер | Adafruit CAN Pal (5708, TJA1051T/3) — по желанию, вместо BLE-сниффера / шлюза, см. ниже |
 | Питание | DC-DC 12 В → 5 В (от 3 А) от линии под ключом (ACC) через предохранитель 1–2 А |
 | Стенд | Проигрыватель логов на ESP32-S3-WROOM CAM: отдаёт записанный лог с SD по BLE с теми же UUID и ACL, что у сниффера |
@@ -506,7 +506,7 @@ ID `0x17333210` и `0x17333211` (MIB → дисплеи). Кадрировани
 
 ## Протокол сниффер → HUD по BLE
 
-Полное описание протокола со стороны сниффера и гейта — в [esp32-CAN-sniffer-logger-screener](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener). Ниже — то, что нужно HUD.
+Полное описание протокола со стороны сниффера и гейта — в [ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player). Ниже — то, что нужно HUD.
 
 ### Сопряжение по коду доступа (сниффер 2.8.0+, шлюз 1.2.0+)
 
@@ -911,7 +911,7 @@ python tools/can_bitdiff.py can_log_0001.txt.lzma 0x394 --from 30 --to 60
 ## Благодарности
 
 - Проект разработан с помощью **Claude** (Anthropic).
-- [esp32-CAN-sniffer-logger-screener](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener) — сниффер, логгер и BLE-гейт, источник данных для HUD.
+- [ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player) — сниффер, логгер и BLE-гейт, источник данных для HUD.
 - [opendbc](https://github.com/commaai/opendbc) — раскладки `LDW_02`, `WBA_03` и других
   кадров VW MLB/MQB.
 - openpilot — смысл сигналов Lane Assist.

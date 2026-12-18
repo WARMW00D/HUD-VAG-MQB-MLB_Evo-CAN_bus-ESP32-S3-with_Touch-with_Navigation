@@ -12,7 +12,7 @@ without a single edit and built together with LVGL 8.4. Changed something in the
 *The simulator window: the HUD screen (full mode with an animated arrow), the timeline with manoeuvre marks, the list of trip logs and the firmware log*
 
 > **Logs have to be recorded beforehand.** The simulator captures nothing from the car, it only plays back `can_log_NNNN.txt` files.
-> They are written by the ESP32 CAN logger: [esp32-CAN-sniffer-logger-screener](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener).
+> They are written by the ESP32 CAN logger: [ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player).
 > Drive the route you need with it (for the map and navigation, with route guidance switched on), then open the file or folder
 > with the recording in the simulator.
 

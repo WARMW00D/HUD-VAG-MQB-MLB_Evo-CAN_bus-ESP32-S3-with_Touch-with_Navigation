@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> A new version of this project is available in the [HUD Waveshare S3 v2 repository](https://github.com/WARMW00D/HUD_Waveshare_S3_ver2).
+> A new version of this project is available in the [HUD Waveshare S3 v2 repository](https://github.com/WARMW00D/HUD-VAG-MQB-MLB_Evo-CAN_bus-ESP32-S3-with-Touch-with_Navigation-Variant2).
 
 # HUD for Audi A4 B9 (MLB-Evo/MQB) on Waveshare ESP32-S3-Touch-LCD-3.49
 
@@ -9,7 +9,7 @@ Data is read passively from the I-CAN (infotainment) bus on MLB-Evo or from the 
 
 [Русская версия](README_ru.md)
 
-> **Data source** — the sniffer / BLE gateway: [esp32-CAN-sniffer-logger-screener](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener).
+> **Data source** — the sniffer / BLE gateway: [ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player).
 > The same repository describes a simplified CAN→BLE gateway for the HUD (no SD card, powered from ACC).
 
 > **Disclaimer.** This is an experimental hobby project provided "as is", without warranty of any kind. Building, installing and using it is entirely at your own risk and responsibility; the authors accept no liability. It is not a safety system and must not be relied on while driving. Camera warnings may be restricted or prohibited in your country. See [Disclaimer and responsibility](#disclaimer-and-responsibility).
@@ -201,8 +201,8 @@ could produce a "negative" age and make a field flicker.
 | Part | What |
 |---|---|
 | Display | Waveshare **ESP32-S3-Touch-LCD-3.49 V2**, 172×640, used in landscape as 640×172 |
-| Sniffer | ESP32-S3 (Super Mini or WROOM) + TJA1051T/3 transceiver, sniffer firmware **2.6.0+** (ACL protocol) — [esp32-CAN-sniffer-logger-screener](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener) |
-| BLE gateway | Simplified HUD-only version of the sniffer: ESP32-S3 Super Mini + TJA1051T/3, no SD or RTC, powered from ACC. Same BLE protocol — described in the same [repository](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener) |
+| Sniffer | ESP32-S3 (Super Mini or WROOM) + TJA1051T/3 transceiver, sniffer firmware **2.6.0+** (ACL protocol) — [ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player) |
+| BLE gateway | Simplified HUD-only version of the sniffer: ESP32-S3 Super Mini + TJA1051T/3, no SD or RTC, powered from ACC. Same BLE protocol — described in the same [repository](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player) |
 | Own CAN transceiver | Adafruit CAN Pal (5708, TJA1051T/3) — optional, instead of the BLE sniffer / gateway, see below |
 | Power | DC-DC 12 V → 5 V (3 A or more) from an ACC-switched line, through a 1–2 A fuse |
 | Bench | Log player on ESP32-S3-WROOM CAM: replays a recorded log from SD over BLE with the same UUIDs and ACL as the sniffer |
@@ -507,7 +507,7 @@ Header: `opcode = hdr>>12 & 7` (3 = HeartbeatStatus, 4 = Status), `lsg = hdr>>6 
 
 ## Sniffer → HUD BLE protocol
 
-The full protocol description on the sniffer/gateway side is in [esp32-CAN-sniffer-logger-screener](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener). Below is what the HUD needs.
+The full protocol description on the sniffer/gateway side is in [ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player). Below is what the HUD needs.
 
 ### Passkey pairing (sniffer 2.8.0+, gateway 1.2.0+)
 
@@ -914,7 +914,7 @@ If you do not agree with these terms, do not build or use the Project.
 ## Credits
 
 - Developed with the help of **Claude** (Anthropic).
-- [esp32-CAN-sniffer-logger-screener](https://github.com/WARMW00D/esp32-CAN-sniffer-logger-screener) — sniffer, logger and BLE gateway, the HUD's data source.
+- [ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player](https://github.com/WARMW00D/ESP32-CAN-Sniffer-Logger-Screener-CAN_BLE_player) — sniffer, logger and BLE gateway, the HUD's data source.
 - [opendbc](https://github.com/commaai/opendbc) — layouts of `LDW_02`, `WBA_03` and other
   VW MLB/MQB frames.
 - openpilot — meaning of the Lane Assist signals.
